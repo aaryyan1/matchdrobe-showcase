@@ -84,10 +84,7 @@ sent to an AI model for styling and tagging.
 
 ## Source code
 
-The source code is in a private repository. If you're a recruiter or hiring manager and want a walkthrough, contact me
-through my [GitHub profile](https://github.com/aaryyan1).
-
----
+The source code is in a private repository.
 
 © 2026 Aaryyan Bahl. All rights reserved. No part of this project may be copied, used, modified or distributed
 without written permission.
